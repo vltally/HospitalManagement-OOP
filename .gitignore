@@ -1,0 +1,22 @@
+# .NET Build Artifacts
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+# VS Code
+.vscode/
+
+# SQLite
+*.db
+*.db-shm
+*.db-wal
+
+# OS specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini

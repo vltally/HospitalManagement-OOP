@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="LR1/LR1.csproj" />
+  <Project Path="LR2/LR2.csproj" />
+  <Project Path="LR3/LR3.csproj" />
+  <Project Path="LR4-5/LR4-5.csproj" />
+  <Project Path="LR6-7/LR6-7.csproj" />
+  <Project Path="OOP/OOP.csproj" />
+</Solution>
